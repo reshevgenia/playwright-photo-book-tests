@@ -1,0 +1,14 @@
+{
+  "name": "kartenmacherei-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end tests for the kartenmacherei photo book configurator",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^25.0.8"
+  }
+}
